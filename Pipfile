@@ -5,8 +5,12 @@ name = "pypi"
 
 [packages]
 pandas = "*"
-numpy = "*"
 matplotlib = "*"
+jupyter = "*"
+jupyterlab = "*"
+torch = "*"
+numpy = "*"
+tensorflow = "*"
 
 [dev-packages]
 
